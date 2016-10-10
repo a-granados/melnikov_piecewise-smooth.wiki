@@ -4,9 +4,9 @@ The Melnikov method and subharmonic orbits in a piecewise-smooth system</a> .
 
 **List of files, routines and their goals**
 - system.dat contains system parameters: n m y0 t0 delta rho omega, where
- nT is the period of the desired periodic orbit
-    -2*m the number of impacts
-    -y0 is the initial sead for the Newton method, such that (0,y0) is the initial condition for an nT period orbit of the unperturbed system
+..-nT is the period of the desired periodic orbit
+..-2*m the number of impacts
+    --y0 is the initial sead for the Newton method, such that (0,y0) is the initial condition for an nT period orbit of the unperturbed system
 * t0 is the zero of the modified Melnikov function
 * delta is perturbation parameter
 * rho is the ratio between the forcing and the restitution coefficient
