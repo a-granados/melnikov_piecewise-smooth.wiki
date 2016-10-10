@@ -2,7 +2,7 @@ This software is the one used to compute the numerical results presented in
 <a href="http://dx.doi.org/10.1137/110850359">
 The Melnikov method and subharmonic orbits in a piecewise-smooth system</a> .
 
-#List of files, routines and their goals
+**List of files, routines and their goals**
 
     - system.dat contains system parameters: n m y0 t0 delta rho omega, where
         * nT is the period of the desired periodic orbit
